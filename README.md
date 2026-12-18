@@ -1,7 +1,4 @@
-# advent-day4
-
-
-
+# Slack-Bot
 
 Heylo friends, this is a simple slack bot, made with typescript and nodejs.
 
