@@ -35,7 +35,7 @@ app.message("time", async ({ say }) => {
 
 app.message("cat", async ({ say }) => {
     const fetchId = await fetch("https://cataas.com/cat?json=true");
-    const getId = await fetchId.json();
+    const getId = (await fetchId.json()) as { id: string };
     const id = getId.id;
     await say(`https://cataas.com/cat/${id}`);
 });
@@ -44,7 +44,7 @@ app.command("/truth", async ({ ack, respond }) => {
     await ack();
 
     const fetchTruth = await fetch("https://api.truthordarebot.xyz/v1/truth");
-    const truthData = await fetchTruth.json();
+    const truthData = (await fetchTruth.json()) as { question: string };
 
     await respond(`${truthData.question}`);
 });
@@ -53,7 +53,7 @@ app.command("/dare", async ({ ack, respond }) => {
     await ack();
 
     const fetchDare = await fetch("https://api.truthordarebot.xyz/api/dare");
-    const dareData = await fetchDare.json();
+    const dareData = (await fetchDare.json()) as { question: string };
 
     await respond(`${dareData.question}`);
 });
