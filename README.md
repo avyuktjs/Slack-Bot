@@ -14,6 +14,11 @@ it was my first time making making slack bot.
 
 
 
+slack channel link [slack](https://hackclub.enterprise.slack.com/archives/C0CU0FQLCP6)
+
+
+
+
 To install dependencies:
 
 ```bash
